@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## E Aí 👋
+**Maurício Gonçalves Silva** é um Dev Junior Atualmente estudando XAMPP e PHP, trabalhando em projetos usando Python, Pyautogui, fask, json, html e css. Cursando Desenvolvimento Web no Pão dos Pobres  
 <!--
 **MauricioGoncalvesDev/MauricioGoncalvesDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
